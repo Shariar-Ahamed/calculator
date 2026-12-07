@@ -1,39 +1,62 @@
 # Modern Scientific Calculator
 
-A beautiful, modern, and fully responsive scientific calculator built with HTML, CSS, and JavaScript. Features a glassmorphism-inspired UI, smooth transitions, and support for both basic and scientific operations.
+A responsive, glassmorphism-styled scientific calculator built with **HTML5**, **CSS3**, and **Vanilla JavaScript**—supporting standard arithmetic, trigonometric & logarithmic operations, mathematical constants, and animated result feedback.
 
-![screenshot](screenshot.png)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Calculator-0EA5E9?style=flat-square&logo=githubpages&logoColor=white)](https://shariar-ahamed.github.io/calculator/)
+![HTML5](https://img.shields.io/badge/HTML5-Markup-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Glassmorphism_UI-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=flat-square&logo=javascript&logoColor=141414)
+[![License](https://img.shields.io/badge/License-MIT-10B981?style=flat-square)](./LICENSE)
 
-## Live Demo
-[View on GitHub Pages](https://shariar-ahamed.github.io/Ai_Generated_Calculator/)
+---
 
-## Repository
-[https://github.com/shariar-ahamed/Ai_Generated_Calculator](https://github.com/shariar-ahamed/Ai_Generated_Calculator)
+## Interface Preview
 
-## Features
-- Basic arithmetic operations (+, −, ×, ÷, %)
-- Scientific functions (sin, cos, tan, log, ln, sqrt, power, π, e, parentheses)
-- Responsive and colorful glassmorphism design
-- Smooth animated transitions for results
-- Keyboard and mouse support
+<p align="center">
+  <img src="./screenshot.png" alt="Modern Scientific Calculator Preview" width="85%" />
+</p>
 
-## Usage
-1. Clone or download this repository:
-   ```sh
-   git clone https://github.com/shariar-ahamed/Ai_Generated_Calculator.git
-   ```
-2. Open `index.html` in your browser.
-3. Enjoy using the calculator!
+---
 
-## Folder Structure
+## Supported Operations
+
+| Category | Functions & Controls |
+| :--- | :--- |
+| **Basic Arithmetic** | Addition (`+`), Subtraction (`−`), Multiplication (`×`), Division (`÷`), Percentage (`%`), Decimal (`.`), Parentheses (`(`, `)`) |
+| **Trigonometry (Degrees)** | `sin`, `cos`, `tan` (automatically converted from degrees to radians) |
+| **Logarithms & Powers** | Natural Log (`ln`), Base-10 Log (`log`), Exponential (`eˣ`), Square Root (`√`), Custom Power (`xʸ`) |
+| **Constants & Utilities** | Pi (`π`), Euler's Number (`e`), Clear (`C`), Backspace (`⌫`), Animated Evaluation (`=`) with error fallback |
+
+---
+
+## Project Structure
+
+```text
+calculator/
+├── index.html        # Calculator display, scientific pad & numeric keypad markup
+├── style.css         # Glassmorphism styling, grid layout & result animation
+├── script.js         # Expression evaluation, math helpers & click event handlers
+├── screenshot.png    # Interface preview
+├── LICENSE           # MIT License
+└── README.md         # Project documentation
 ```
-index.html
-style.css
-script.js
+
+---
+
+## Run Locally
+
+```bash
+# Clone the repository
+git clone https://github.com/Shariar-Ahamed/calculator.git
+cd calculator
+
+# Open index.html directly in any modern browser
 ```
 
-## Screenshot
-Add a screenshot named `screenshot.png` in the root directory to display it above.
+---
 
-## License
-This project is open source and available under the [MIT License](LICENSE).
+## License & Author
+
+Licensed under the [MIT License](./LICENSE).
+
+**Shariar Ahamed** — [Portfolio](https://www.shariarahamed.com) • [GitHub](https://github.com/Shariar-Ahamed)
